@@ -1,0 +1,60 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    background-color: rgb(233, 65, 101);
+    display: flex;
+    justify-content: center;
+  align-items: center; 
+  height: 70vh;
+}
+#gg{
+    background-color: blueviolet;
+    width:200px;
+    height: 30px;
+
+}
+.box{
+    position: absolute;
+    width: 120px;
+    height: 190px;
+    rotate: 45deg;
+    border-radius: 45% 45% 0% 0%;
+        box-shadow: 14px -11px 10px 2px white;
+    background-color: rgb(255, 0, 43);
+}
+.sumi{
+    font-size: 50px;
+    color: antiquewhite;
+    margin-bottom: 200px;
+    justify-content: center;
+}
+.box1{
+    position: absolute;
+    width: 120px;
+    height: 190px;
+    border-radius: 45% 45% 0% 0%;
+    rotate: -45deg;
+    left: -50px;
+    box-shadow: -14px -11px 10px 2px white; 
+    background-color: rgb(255, 0, 43);
+
+}
+
+.heart {
+    position: relative;
+    animation: heartbeat 0.4s infinite ease-in-out;
+}
+
+@keyframes heartbeat {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.2);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
