@@ -1,0 +1,98 @@
+body{
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(110, 174, 209);
+}
+.login-box{
+    display:flex;
+    align-items: center;
+    /* justify-content: center; */
+    flex-direction: column;
+    width:350px;
+    height: 450px;
+    background: linear-gradient(to right, rgb(61, 249, 255) ,rgb(24, 12, 12));
+    border-radius: 20px;
+    box-shadow: 0px 0px 20px 15px rgba(0, 0, 0, 0.575);
+}
+#user-inp{
+    width: 260px;
+    height: 40px;
+    border-radius: 12px;
+    border: none;
+    /* margin-top: 12px; */
+    transition: 0.4s ease;    
+}
+#user-inp:hover{
+    transform: scale(1.1);
+    box-shadow: 0px 0px 30px 2px rgb(30, 28, 37);
+
+}
+#pass-inp{
+    width: 260px;
+    height: 40px;
+    border-radius: 12px;
+    border: none;
+    transition: 0.4s ease;
+}
+#pass-inp:hover{
+    transform: scale(0.9);
+    box-shadow: 0px 0px 30px 2px rgb(30, 28, 37);
+}
+.header{
+    font-size: 40px;
+    color: aliceblue;
+}
+.user1{
+    margin:50px 0 20px;
+    font-size: 22px;
+    display: block;
+    color: rgb(255, 255, 255);
+
+}
+hr {
+    width: 100%;
+    border: none;
+    margin-top: 20px;
+    height: 1px;
+    background-color: black;
+}
+.pass{
+    margin:20px 0 12px;
+    display: block;
+    color: aliceblue;
+    font-size: 22px;   
+}
+#btn-submit{
+    width: 220px;
+    height: 45px;
+    background-color: rgb(9, 97, 148);
+    border: none;
+    border-radius: 12px;
+    margin: 30px 0 0;
+    box-shadow: 10px 10px 5px ;
+    transition: 0.4s ease;
+    cursor: pointer;
+}
+#btn-submit:hover{
+    transform: scale(1.1);
+    box-shadow: 0px 0px 30px 4px rgb(30, 28, 37);
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
