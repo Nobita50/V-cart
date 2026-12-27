@@ -1,19 +1,51 @@
 :root {
-    --bg-color: #f5f5f5;
-    --secondary-bg: #ffffff;
-    --header-color: #b2a5a5;
-    --text-color: #333333;
-    --heading-color: #111111;
-    --button-bg: #ff6600;
-    --button-text: #ffffff;
-    --primary-color: #ff6600;
-    --border-color: #0b0a0a;
-    --shadow-color: rgba(217, 206, 206, 0.675);
+    /* Background Colors */
+    --bg-primary: #ffffff;
+    --bg-secondary: #64a1dd;
+
+    /* Button Colors */
+    --btn-primary: #121722;
+    --btn-secondary: #1e293b;
+
+    /* Text Colors */
+    --text-primary: #000000;
+    --text-secondary: #ffffff;
+
+    /* Border Colors */
+    --border-color: #111418;
+
+    /* Hover Colors */
+    --hover-primary: #1d4ed8;
+    --hover-secondary: #334155;
+
+    --font-h1: 32px;
+    --font-h2: 26px;
+    --font-h3: 22px;
+
+    /* Body Text */
+    --font-body: 16px;
+    --font-small: 14px;
+    --font-tiny: 12px;
+
+    /* Buttons */
+    --font-button: 15px;
+
+    --space-xs: 4px;
+    --space-sm: 8px;
+    --space-md: 16px;
+    --space-lg: 24px;
+    --space-xl: 32px;
+    --space-2xl: 48px;
+    --space-3xl: 64px;
+}
+* {
+    margin: 0;   
 }
 body {
-    font-family:Arial, Helvetica, sans-serif;
-    background:var(--bg-color);
+    background:var(--bg-primary);
+    font-family: var('Inter', sans-serif);
 }
+
 
 header {
     width: 712px;
@@ -22,11 +54,31 @@ header {
     justify-self: center;
     align-items: center;
     color: white;
-    background: linear-gradient(to right, rgb(209, 108, 50), rgb(16, 16, 27));
-    border: 4px solid black;
+    background:var(--bg-secondary);
+    border: 1.5px solid black;
     border-radius: 20px;
 }
+.page{
+    position: absolute;
+    background-color: #000000;
+    border-radius: 12px;
+    display: none;
+    /* box-shadow: 0px 0px 10px 10px black ; */
+}
 
+.appl:hover{
+    background-color: aqua;
+    .page{
+        display: flex;
+    }
+}
+#pages{
+    display: block;
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+
+}
 .logo {
     width: 50px;
     margin: 5px 10px;
@@ -40,59 +92,53 @@ header {
 }
 
 .tag {
-    margin-top: 10px;
+    margin:10px 0 0 40px;
 }
-
 .a1 {
     margin: 10px;
     color: black;
     font-size: 17px;
     text-decoration: none;
+    transition:0.6s ease;
+
+}
+.a1:hover{
+    transform: scale(1.1);
+    color: var(--text-secondary);
+
 }
 
-#search {
+#search-inp {
     width: 200px;
     height: 40px;
+    border:none;  
     padding-left: 15px;
     border-radius: 15px;
     font-size: 16px;
-}
+    margin-left:auto;
+    margin-right: 10px;
+    transition: transform 0.3s ease;
+    /* transform-origin: center; */
 
+}
+#search-inp:hover {
+    transform: scale(1.1);
+}
 .top {
     margin-top: 40px;
-    font-size: 40px;
+    font-size: var(--font-h1);
     text-align: center;
 }
 
-#home2 {
-    width: 50%;
-    height: 60vh;
-    background: brown;
+#opt-cont {
+    width: 92vw;
+    height:60vh;
+    background:var(--bg-secondary);
+    border-radius:20px;
+    
 }
-.contant1{
-    width:90%;
-    margin-top: 5%;
-    height: 400px;
-    background-color: var(--bg-color);
-}
-.img-game1{
-    position: absolute;
-    border: 2px solid black;
-    border-radius: 12px;
-    width: 300px;
-    height:300px;
-    margin-left: 50%;
-    box-shadow: 10px #111111;
+.heading{
+    color: var(--text-secondary);
+    margin-top: var(--space-md);
 
-}
-.img-game{
-    border-radius: 50%;
-    width: 300px;
-    height:300px;
-
-}
-.header{
-    font-size: 35px;
-    margin:30px 0 0 30px;
-    margin-top: 20px;
 }
